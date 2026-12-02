@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-02T01:10:56.703Z",
+  "lastSuccessfulCheckAt": "2026-12-02T01:20:58.777Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -915,6 +915,7 @@
       "https://egl.circlly.com/auctions/angelic-pretty-dressy-time-dress-dressy-rose-headband",
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
+      "https://egl.circlly.com/auctions/angelic-pretty-harliquinade-jsk-with-matching-soft-bonnet-and-otk-s",
       "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
       "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
       "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy",
@@ -929,6 +930,7 @@
       "https://egl.circlly.com/auctions/angelic-pretty-dressy-time-dress-dressy-rose-headband",
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
+      "https://egl.circlly.com/auctions/angelic-pretty-harliquinade-jsk-with-matching-soft-bonnet-and-otk-s",
       "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
       "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
       "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy",
@@ -941,7 +943,6 @@
       "https://egl.circlly.com/auctions/dreamy-parfait-jsk-angelic-pretty",
       "https://egl.circlly.com/auctions/angelic-pretty-chocolate-rosette-salopette-headbow-and-tote-bag-set",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
-      "https://egl.circlly.com/auctions/angelic-pretty-harliquinade-jsk-with-matching-soft-bonnet-and-otk-s",
       "https://egl.circlly.com/auctions/chess-emblem-special-jsk-set-28df1b55-a410-4e2f-a08c-e6b6030456aa",
       "https://egl.circlly.com/auctions/closet-cleaning-altered-cirque-du-l-etoile-napoleon-jsk-red",
       "https://egl.circlly.com/auctions/angelic-pretty-castle-mirage-with-cannotier",
