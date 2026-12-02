@@ -1804,5 +1804,11 @@
     ],
     "lastPagesScanned": 1
   },
-  "combinedNewUnitedStatesBaselineAt": "2026-11-14T00:31:48.437Z"
+  "combinedNewUnitedStatesBaselineAt": "2026-11-14T00:31:48.437Z",
+  "connectivityOutage": {
+    "kind": "cloudflare-blocked",
+    "startedAt": "2026-12-02T20:54:50.163Z",
+    "lastFailureReportedAt": "2026-12-02T20:54:50.163Z",
+    "lastProbeAt": "2026-12-02T20:54:50.163Z"
+  }
 }
