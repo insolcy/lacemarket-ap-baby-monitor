@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-02T05:01:11.868Z",
+  "lastSuccessfulCheckAt": "2026-12-02T05:10:39.034Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,7 +911,6 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
-      "https://egl.circlly.com/auctions/my-advent-calendar-magic-of-the-happiness-over-the-special-day-cutsew-op-f5c05dd9-1257-40e1-aec1-4ac2c94862f8",
       "https://egl.circlly.com/auctions/btssb-my-sweet-mate-kumya-s-honey-hunt-sophie-jsk-bonnet-free-bonus-accessories",
       "https://egl.circlly.com/auctions/angelic-pretty-dressy-time-dress-dressy-rose-headband",
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
@@ -922,10 +921,10 @@
       "https://egl.circlly.com/auctions/nwt-mto-2021-sugary-carnival-jsk-in-pink-angelic-pretty",
       "https://egl.circlly.com/auctions/baked-sweets-parade-jsk-angelic-pretty-pink",
       "https://egl.circlly.com/auctions/in-a-fairy-tale-jsk-angelic-pretty-old-school",
-      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-rose-candle"
+      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-rose-candle",
+      "https://egl.circlly.com/auctions/ap-cutest-heart-dress-set-in-pink"
     ],
     "seen": [
-      "https://egl.circlly.com/auctions/my-advent-calendar-magic-of-the-happiness-over-the-special-day-cutsew-op-f5c05dd9-1257-40e1-aec1-4ac2c94862f8",
       "https://egl.circlly.com/auctions/btssb-my-sweet-mate-kumya-s-honey-hunt-sophie-jsk-bonnet-free-bonus-accessories",
       "https://egl.circlly.com/auctions/angelic-pretty-dressy-time-dress-dressy-rose-headband",
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
@@ -938,6 +937,7 @@
       "https://egl.circlly.com/auctions/in-a-fairy-tale-jsk-angelic-pretty-old-school",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-rose-candle",
       "https://egl.circlly.com/auctions/ap-cutest-heart-dress-set-in-pink",
+      "https://egl.circlly.com/auctions/my-advent-calendar-magic-of-the-happiness-over-the-special-day-cutsew-op-f5c05dd9-1257-40e1-aec1-4ac2c94862f8",
       "https://egl.circlly.com/auctions/angelic-pretty-harliquinade-jsk-with-matching-soft-bonnet-and-otk-s",
       "https://egl.circlly.com/auctions/eternal-rose-bouquet-jsk-otk-s-in-sax-and-half-bonnet-set",
       "https://egl.circlly.com/auctions/dreamy-parfait-jsk-angelic-pretty",
