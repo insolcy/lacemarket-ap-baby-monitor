@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-03T04:50:58.162Z",
+  "lastSuccessfulCheckAt": "2026-12-03T05:00:54.103Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -921,8 +921,8 @@
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
       "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
-      "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
-      "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy"
+      "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy",
+      "https://egl.circlly.com/auctions/nwt-mto-2021-sugary-carnival-jsk-in-pink-angelic-pretty"
     ],
     "seen": [
       "https://egl.circlly.com/auctions/baby-the-star-shine-bright-babydoll-set",
@@ -935,9 +935,9 @@
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
       "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
-      "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
       "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy",
       "https://egl.circlly.com/auctions/nwt-mto-2021-sugary-carnival-jsk-in-pink-angelic-pretty",
+      "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
       "https://egl.circlly.com/auctions/fancy-bunny-short-sleeve-op-metamophose",
       "https://egl.circlly.com/auctions/btssb-cinderella-ribbon",
       "https://egl.circlly.com/auctions/angelic-pretty-belle-epoque-rose-jsk-with-bonnet-and-otk-s",
