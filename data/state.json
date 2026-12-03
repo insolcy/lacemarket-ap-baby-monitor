@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-03T02:25:28.013Z",
+  "lastSuccessfulCheckAt": "2026-12-03T02:31:15.273Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/btssb-twinkle-constellation-and-the-stars-of-confeito-jsk-nwt-and-kc",
       "https://egl.circlly.com/auctions/btssb-fairy-ribbon-jsk-02e41996-222f-463b-b297-989eccde70c6",
       "https://egl.circlly.com/auctions/2013-btssb-floral-print-classical-jsk-heabow",
       "https://egl.circlly.com/auctions/btssb-cinderella-ribbon",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
       "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
-      "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775",
-      "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy"
+      "https://egl.circlly.com/auctions/ap-country-of-sweets-jsk-2011-1dcdf2d0-88bf-48be-8d09-95aa79abe775"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/btssb-twinkle-constellation-and-the-stars-of-confeito-jsk-nwt-and-kc",
       "https://egl.circlly.com/auctions/btssb-fairy-ribbon-jsk-02e41996-222f-463b-b297-989eccde70c6",
       "https://egl.circlly.com/auctions/2013-btssb-floral-print-classical-jsk-heabow",
       "https://egl.circlly.com/auctions/btssb-cinderella-ribbon",
