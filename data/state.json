@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-04T00:41:09.224Z",
+  "lastSuccessfulCheckAt": "2026-12-04T00:51:06.307Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/btssb-babydoll-jsk-black-d50ac512-6241-46c8-8317-075d4a37ac33",
       "https://egl.circlly.com/auctions/freshly-picked-strawberries-op-full-set-socks-kc",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-cul-de-paris-jsk-2008-size-l",
       "https://egl.circlly.com/auctions/baby-the-star-shine-bright-babydoll-set",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-dressy-time-dress-dressy-rose-headband",
       "https://egl.circlly.com/auctions/angelic-pretty-fluer-cat-jsk-sax-damage",
       "https://egl.circlly.com/auctions/angelic-pretty-noble-collection-jsk-ivory",
-      "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc",
-      "https://egl.circlly.com/auctions/btssb-pocket-embroidery-jsk-in-navy"
+      "https://egl.circlly.com/auctions/angelic-pretty-be-my-valentine-jsk-handmade-kc"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/btssb-babydoll-jsk-black-d50ac512-6241-46c8-8317-075d4a37ac33",
       "https://egl.circlly.com/auctions/freshly-picked-strawberries-op-full-set-socks-kc",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-cul-de-paris-jsk-2008-size-l",
       "https://egl.circlly.com/auctions/baby-the-star-shine-bright-babydoll-set",
