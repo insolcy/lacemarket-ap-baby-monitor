@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-06T00:21:16.589Z",
+  "lastSuccessfulCheckAt": "2026-12-06T00:31:28.162Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/sugar-bouquet-op-w-kc",
       "https://egl.circlly.com/auctions/btssb-pearl-bouquet-jsk-2023-in-pink",
       "https://egl.circlly.com/auctions/ap-sugar-cross-cutsew-op-fc5367cd-5d5d-4640-a50a-48fb87d24658",
       "https://egl.circlly.com/auctions/closet-cleaning-btssb-babydoll-jsk-in-black-white",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/btssb-fallin-ribbon-jsk-2022",
       "https://egl.circlly.com/auctions/btssb-velveteen-babydoll-jsk-headdress",
       "https://egl.circlly.com/auctions/freshly-picked-strawberries-op-full-set-socks-kc",
-      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-cul-de-paris-jsk-2008-size-l",
-      "https://egl.circlly.com/auctions/baby-the-star-shine-bright-babydoll-set"
+      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-cul-de-paris-jsk-2008-size-l"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/sugar-bouquet-op-w-kc",
       "https://egl.circlly.com/auctions/btssb-pearl-bouquet-jsk-2023-in-pink",
       "https://egl.circlly.com/auctions/ap-sugar-cross-cutsew-op-fc5367cd-5d5d-4640-a50a-48fb87d24658",
       "https://egl.circlly.com/auctions/closet-cleaning-btssb-babydoll-jsk-in-black-white",
