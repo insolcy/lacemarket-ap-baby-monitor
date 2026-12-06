@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-06T03:01:29.963Z",
+  "lastSuccessfulCheckAt": "2026-12-06T03:11:15.189Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/btssb-flower-cart-embroidery-jsk-i-special-colorway-with-ap-kc",
       "https://egl.circlly.com/auctions/angelic-pretty-brilliant-princess-story-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-w-kc",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/diner-doll-op-apron-pink-angelic-pretty",
       "https://egl.circlly.com/auctions/angelic-pretty-wedding-cake-pullip-doll-2023-original",
       "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-lot",
-      "https://egl.circlly.com/auctions/btssb-fallin-ribbon-jsk-2022",
-      "https://egl.circlly.com/auctions/btssb-velveteen-babydoll-jsk-headdress"
+      "https://egl.circlly.com/auctions/btssb-fallin-ribbon-jsk-2022"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/btssb-flower-cart-embroidery-jsk-i-special-colorway-with-ap-kc",
       "https://egl.circlly.com/auctions/angelic-pretty-brilliant-princess-story-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-w-kc",
