@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-09T21:01:01.809Z",
+  "lastSuccessfulCheckAt": "2026-12-09T21:11:48.594Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
       "https://egl.circlly.com/auctions/angelic-pretty-shoulder-ribbon-jsk-pink",
       "https://egl.circlly.com/auctions/scallop-hem-jsk-2024",
       "https://egl.circlly.com/auctions/my-friend-usakumya-sophie-jsk-bear-headress-and-utk-s-set",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/ap-sweetie-violet-pink-jsk-kc-35cbe0d7-8780-427b-aaf7-8b4de7cbb185",
       "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-black-ap-blouse",
       "https://egl.circlly.com/auctions/angelic-pretty-halloween-treats-op-f06f20c1-365f-4ce5-967a-8e77db1a571a",
-      "https://egl.circlly.com/auctions/angelic-pretty-horror-candy-shop-jsk-with-bow",
-      "https://egl.circlly.com/auctions/black-jewelry-jelly-jsk"
+      "https://egl.circlly.com/auctions/angelic-pretty-horror-candy-shop-jsk-with-bow"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
       "https://egl.circlly.com/auctions/angelic-pretty-shoulder-ribbon-jsk-pink",
       "https://egl.circlly.com/auctions/scallop-hem-jsk-2024",
       "https://egl.circlly.com/auctions/my-friend-usakumya-sophie-jsk-bear-headress-and-utk-s-set",
