@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-10T00:37:12.665Z",
+  "lastSuccessfulCheckAt": "2026-12-10T00:41:28.165Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
       "https://egl.circlly.com/auctions/angelic-pretty-shoulder-ribbon-jsk-pink",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-jewelry-op",
       "https://egl.circlly.com/auctions/btssb-ruban-de-no-l-neige-jumper-skirt",
       "https://egl.circlly.com/auctions/ap-sweetie-violet-pink-jsk-kc-35cbe0d7-8780-427b-aaf7-8b4de7cbb185",
-      "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-black-ap-blouse",
-      "https://egl.circlly.com/auctions/angelic-pretty-halloween-treats-op-f06f20c1-365f-4ce5-967a-8e77db1a571a"
+      "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-black-ap-blouse"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
       "https://egl.circlly.com/auctions/angelic-pretty-shoulder-ribbon-jsk-pink",
