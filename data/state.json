@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-10T01:41:03.086Z",
+  "lastSuccessfulCheckAt": "2026-12-10T01:51:17.898Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/lace-frill-jsk-288c0b3f-fee9-41db-b34e-81f231de4194",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-jewelry-op",
       "https://egl.circlly.com/auctions/btssb-ruban-de-no-l-neige-jumper-skirt",
-      "https://egl.circlly.com/auctions/ap-sweetie-violet-pink-jsk-kc-35cbe0d7-8780-427b-aaf7-8b4de7cbb185",
-      "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-black-ap-blouse"
+      "https://egl.circlly.com/auctions/ap-sweetie-violet-pink-jsk-kc-35cbe0d7-8780-427b-aaf7-8b4de7cbb185"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
