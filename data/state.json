@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-11T19:13:11.915Z",
+  "lastSuccessfulCheckAt": "2026-12-11T19:20:56.099Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -915,7 +915,6 @@
       "https://egl.circlly.com/auctions/candy-country-alice-jsk-fac44f19-e12f-4433-add6-425c1fdd7bbf",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4",
       "https://egl.circlly.com/auctions/us-only-nwt-full-set-btssb-kumya-s-princess-ribbonette-op-set-pink",
-      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-kayley-fleur-scallop-jsk",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-pink",
       "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
@@ -930,7 +929,6 @@
       "https://egl.circlly.com/auctions/candy-country-alice-jsk-fac44f19-e12f-4433-add6-425c1fdd7bbf",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4",
       "https://egl.circlly.com/auctions/us-only-nwt-full-set-btssb-kumya-s-princess-ribbonette-op-set-pink",
-      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-kayley-fleur-scallop-jsk",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-pink",
       "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
@@ -939,6 +937,7 @@
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
+      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/pintuck-jsk-2005",
       "https://egl.circlly.com/auctions/innocent-world-lauretta-rose-jsk-and-tights",
