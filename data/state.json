@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-11T16:40:57.954Z",
+  "lastSuccessfulCheckAt": "2026-12-11T16:51:17.211Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-traumerei-of-bright-stars-op-a831330d-89b3-472b-8a3b-b273f8731ff5",
       "https://egl.circlly.com/auctions/pintuck-jsk-2005",
       "https://egl.circlly.com/auctions/candy-country-alice-jsk-fac44f19-e12f-4433-add6-425c1fdd7bbf",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-whimsical-vanilla-chan-tiered-jsk-mint-read-description",
       "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
-      "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
-      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013"
+      "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-traumerei-of-bright-stars-op-a831330d-89b3-472b-8a3b-b273f8731ff5",
       "https://egl.circlly.com/auctions/pintuck-jsk-2005",
       "https://egl.circlly.com/auctions/candy-country-alice-jsk-fac44f19-e12f-4433-add6-425c1fdd7bbf",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4",
