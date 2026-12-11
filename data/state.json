@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-11T00:31:21.923Z",
+  "lastSuccessfulCheckAt": "2026-12-11T00:36:24.960Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -915,8 +915,6 @@
       "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
       "https://egl.circlly.com/auctions/angelic-pretty-whimsical-vanilla-chan-tiered-jsk-mint-read-description",
       "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
-      "https://egl.circlly.com/auctions/innocent-world-lauretta-rose-jsk-and-tights",
-      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
@@ -931,8 +929,6 @@
       "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
       "https://egl.circlly.com/auctions/angelic-pretty-whimsical-vanilla-chan-tiered-jsk-mint-read-description",
       "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
-      "https://egl.circlly.com/auctions/innocent-world-lauretta-rose-jsk-and-tights",
-      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
       "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
@@ -941,6 +937,8 @@
       "https://egl.circlly.com/auctions/lovely-poodle-special-set-jsk-kc",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-jewelry-op",
       "https://egl.circlly.com/auctions/btssb-ruban-de-no-l-neige-jumper-skirt",
+      "https://egl.circlly.com/auctions/innocent-world-lauretta-rose-jsk-and-tights",
+      "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/ap-sweetie-violet-pink-jsk-kc-35cbe0d7-8780-427b-aaf7-8b4de7cbb185",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/ap-lyrical-party-going-out-set-black-ap-blouse",
