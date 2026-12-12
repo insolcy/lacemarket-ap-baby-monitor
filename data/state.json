@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-12T18:40:32.322Z",
+  "lastSuccessfulCheckAt": "2026-12-12T18:50:32.638Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -918,11 +918,11 @@
       "https://egl.circlly.com/auctions/us-only-nwt-full-set-btssb-kumya-s-princess-ribbonette-op-set-pink",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-kayley-fleur-scallop-jsk",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-pink",
-      "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
       "https://egl.circlly.com/auctions/angelic-pretty-whimsical-vanilla-chan-tiered-jsk-mint-read-description",
       "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
-      "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink"
+      "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
+      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013"
     ],
     "seen": [
       "https://egl.circlly.com/auctions/angelic-pretty-milky-planet-op-in-pink-2013-with-kc",
@@ -932,14 +932,14 @@
       "https://egl.circlly.com/auctions/us-only-nwt-full-set-btssb-kumya-s-princess-ribbonette-op-set-pink",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-kayley-fleur-scallop-jsk",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-pink",
-      "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
       "https://egl.circlly.com/auctions/angelic-pretty-whimsical-vanilla-chan-tiered-jsk-mint-read-description",
       "https://egl.circlly.com/auctions/straps-altered-huge-lot-set-ap-chess-emblem-jsk-beret-several-coords",
       "https://egl.circlly.com/auctions/ap-nakayoshi-bunny-jsk-2021-pink-sax-bunny-ear-headband-set",
       "https://egl.circlly.com/auctions/ap-oldschool-ribbon-shirring-jsk-2002-pink",
+      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
+      "https://egl.circlly.com/auctions/be-my-valentine-jsk-angelic-pretty-in-red",
       "https://egl.circlly.com/auctions/innocent-world-lauretta-rose-jsk-and-tights",
       "https://egl.circlly.com/auctions/my-friend-usakumya-sophie-jsk-bear-headress-and-utk-s-set",
-      "https://egl.circlly.com/auctions/angelic-pretty-dolly-check-op-2013",
       "https://egl.circlly.com/auctions/angelic-pretty-aquarium-carnival-jsk-full-set",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/listing-for-koruhime",
