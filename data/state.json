@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-14T15:15:54.801Z",
+  "lastSuccessfulCheckAt": "2026-12-14T15:20:39.524Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,7 +911,6 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
-      "https://egl.circlly.com/auctions/read-desc-unknown-scallop-hemjsk",
       "https://egl.circlly.com/auctions/btssb-creme-chantilly-princess-jsk-cape-set-pink-nwt",
       "https://egl.circlly.com/auctions/cream-soda-mermaid-op-kc",
       "https://egl.circlly.com/auctions/heart-sherbet-op-528b723f-7643-4386-9eae-b6490c73f790",
@@ -922,10 +921,10 @@
       "https://egl.circlly.com/auctions/btssb-juicy-baby-love-love-berries-scallop-jsk-8844ce96-8956-449a-89fc-bacd2c41310c",
       "https://egl.circlly.com/auctions/btssb-le-ciel-etoile-night-sky-s-gift-brillante-jsk-with-kc",
       "https://egl.circlly.com/auctions/angelic-pretty-milky-planet-op-in-pink-2013-with-kc",
-      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-traumerei-of-bright-stars-op-a831330d-89b3-472b-8a3b-b273f8731ff5"
+      "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-traumerei-of-bright-stars-op-a831330d-89b3-472b-8a3b-b273f8731ff5",
+      "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4"
     ],
     "seen": [
-      "https://egl.circlly.com/auctions/read-desc-unknown-scallop-hemjsk",
       "https://egl.circlly.com/auctions/btssb-creme-chantilly-princess-jsk-cape-set-pink-nwt",
       "https://egl.circlly.com/auctions/cream-soda-mermaid-op-kc",
       "https://egl.circlly.com/auctions/heart-sherbet-op-528b723f-7643-4386-9eae-b6490c73f790",
@@ -938,6 +937,7 @@
       "https://egl.circlly.com/auctions/angelic-pretty-milky-planet-op-in-pink-2013-with-kc",
       "https://egl.circlly.com/auctions/baby-the-stars-shine-bright-traumerei-of-bright-stars-op-a831330d-89b3-472b-8a3b-b273f8731ff5",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-melody-toys-high-waist-jsk-headbow-heart-emblem-brooch-black-x-pink-37ee4297-3778-4225-bbd1-8c03ece28fe4",
+      "https://egl.circlly.com/auctions/read-desc-unknown-scallop-hemjsk",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/candy-country-alice-jsk-fac44f19-e12f-4433-add6-425c1fdd7bbf",
       "https://egl.circlly.com/auctions/iw-classical-strawberry-jsk-with-tights-and-hair-clips",
