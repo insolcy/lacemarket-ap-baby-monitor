@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-18T11:51:17.546Z",
+  "lastSuccessfulCheckAt": "2026-12-18T12:01:17.874Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/ap-rose-museum-special-set-jsk-in-ivory-like-new",
       "https://egl.circlly.com/auctions/mto-dreamy-baby-room-jsk-headdress-2022",
       "https://egl.circlly.com/auctions/happy-treat-party-jsk-pink-bnwt",
       "https://egl.circlly.com/auctions/compact-toys-jsk-with-headbow",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/major-bleeding-wonder-story-kc",
       "https://egl.circlly.com/auctions/ice-cream-parlor-op-send-offers-i-d-like-to-sell-quick",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-ribbon",
-      "https://egl.circlly.com/auctions/lovely-princess-jsk-2025",
-      "https://egl.circlly.com/auctions/ap-parlor-doll-op-set"
+      "https://egl.circlly.com/auctions/lovely-princess-jsk-2025"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/ap-rose-museum-special-set-jsk-in-ivory-like-new",
       "https://egl.circlly.com/auctions/mto-dreamy-baby-room-jsk-headdress-2022",
       "https://egl.circlly.com/auctions/happy-treat-party-jsk-pink-bnwt",
       "https://egl.circlly.com/auctions/compact-toys-jsk-with-headbow",
