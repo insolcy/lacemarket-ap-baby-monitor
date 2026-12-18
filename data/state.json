@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-18T18:51:03.838Z",
+  "lastSuccessfulCheckAt": "2026-12-18T19:01:28.417Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,21 +911,6 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
-      "https://egl.circlly.com/auctions/mto-dreamy-baby-room-jsk-headdress-2022",
-      "https://egl.circlly.com/auctions/happy-treat-party-jsk-pink-bnwt",
-      "https://egl.circlly.com/auctions/compact-toys-jsk-with-headbow",
-      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
-      "https://egl.circlly.com/auctions/sunny-day-brunch-jsk-by-angelic-pretty",
-      "https://egl.circlly.com/auctions/btssb-love-shine-princess-jsk-full-set-in-pink-like-new-bridal-tier",
-      "https://egl.circlly.com/auctions/angelic-pretty-lovely-toybox-black-pink-jsk-bittersweet-plus-size-friendly-2022-with-headbow",
-      "https://egl.circlly.com/auctions/major-bleeding-wonder-story-kc",
-      "https://egl.circlly.com/auctions/ice-cream-parlor-op-send-offers-i-d-like-to-sell-quick",
-      "https://egl.circlly.com/auctions/angelic-pretty-romantic-ribbon",
-      "https://egl.circlly.com/auctions/lovely-princess-jsk-2025",
-      "https://egl.circlly.com/auctions/ap-parlor-doll-op-set"
-    ],
-    "seen": [
-      "https://egl.circlly.com/auctions/mto-dreamy-baby-room-jsk-headdress-2022",
       "https://egl.circlly.com/auctions/happy-treat-party-jsk-pink-bnwt",
       "https://egl.circlly.com/auctions/compact-toys-jsk-with-headbow",
       "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
@@ -937,9 +922,24 @@
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-ribbon",
       "https://egl.circlly.com/auctions/lovely-princess-jsk-2025",
       "https://egl.circlly.com/auctions/ap-parlor-doll-op-set",
+      "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790"
+    ],
+    "seen": [
+      "https://egl.circlly.com/auctions/happy-treat-party-jsk-pink-bnwt",
+      "https://egl.circlly.com/auctions/compact-toys-jsk-with-headbow",
+      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
+      "https://egl.circlly.com/auctions/sunny-day-brunch-jsk-by-angelic-pretty",
+      "https://egl.circlly.com/auctions/btssb-love-shine-princess-jsk-full-set-in-pink-like-new-bridal-tier",
+      "https://egl.circlly.com/auctions/angelic-pretty-lovely-toybox-black-pink-jsk-bittersweet-plus-size-friendly-2022-with-headbow",
+      "https://egl.circlly.com/auctions/major-bleeding-wonder-story-kc",
+      "https://egl.circlly.com/auctions/ice-cream-parlor-op-send-offers-i-d-like-to-sell-quick",
+      "https://egl.circlly.com/auctions/angelic-pretty-romantic-ribbon",
+      "https://egl.circlly.com/auctions/lovely-princess-jsk-2025",
+      "https://egl.circlly.com/auctions/ap-parlor-doll-op-set",
+      "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790",
+      "https://egl.circlly.com/auctions/mto-dreamy-baby-room-jsk-headdress-2022",
       "https://egl.circlly.com/auctions/ap-rose-museum-special-set-jsk-in-ivory-like-new",
       "https://egl.circlly.com/auctions/bunny-ribbon-parfaiteria",
-      "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790",
       "https://egl.circlly.com/auctions/pukupuku-honey-shirring-jsk",
       "https://egl.circlly.com/auctions/strawberry-cake-party",
       "https://egl.circlly.com/auctions/dreamy-fancy-doughnut-jsk-headbow",
