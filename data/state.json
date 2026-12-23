@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-23T07:13:09.978Z",
+  "lastSuccessfulCheckAt": "2026-12-23T07:21:03.127Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/angelic-pretty-wrapping-cherry-jsk-in-pink-read-desc",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/btssb-cherry-rendezvous-op",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-otks-set",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/btssb-circus-tutu-jsk-4ca00895-aad8-4add-9603-d067f1bc409b",
       "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/ap-lyrical-bunny-going-out-set-with-kc-and-utk-s",
-      "https://egl.circlly.com/auctions/nwt-btssb-kumya-s-doki-doki-christmas-party-full-set",
-      "https://egl.circlly.com/auctions/ribbon-ribbon-wrapping-heart-jsk"
+      "https://egl.circlly.com/auctions/nwt-btssb-kumya-s-doki-doki-christmas-party-full-set"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/angelic-pretty-wrapping-cherry-jsk-in-pink-read-desc",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/btssb-cherry-rendezvous-op",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-otks-set",
