@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-24T00:30:50.702Z",
+  "lastSuccessfulCheckAt": "2026-12-24T00:41:19.276Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -921,8 +921,8 @@
       "https://egl.circlly.com/auctions/btssb-circus-tutu-jsk-4ca00895-aad8-4add-9603-d067f1bc409b",
       "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/nwt-btssb-kumya-s-doki-doki-christmas-party-full-set",
-      "https://egl.circlly.com/auctions/ribbon-ribbon-wrapping-heart-jsk",
-      "https://egl.circlly.com/auctions/ap-milky-planet-jsk-head-bow-set"
+      "https://egl.circlly.com/auctions/ap-milky-planet-jsk-head-bow-set",
+      "https://egl.circlly.com/auctions/striped-pleated-salopette-2010-angelic-pretty-blue-x-pink-faded-buttons-buckle"
     ],
     "seen": [
       "https://egl.circlly.com/auctions/angelic-pretty-toy-doll-box-salopette-sax",
@@ -935,9 +935,9 @@
       "https://egl.circlly.com/auctions/btssb-circus-tutu-jsk-4ca00895-aad8-4add-9603-d067f1bc409b",
       "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/nwt-btssb-kumya-s-doki-doki-christmas-party-full-set",
-      "https://egl.circlly.com/auctions/ribbon-ribbon-wrapping-heart-jsk",
       "https://egl.circlly.com/auctions/ap-milky-planet-jsk-head-bow-set",
       "https://egl.circlly.com/auctions/striped-pleated-salopette-2010-angelic-pretty-blue-x-pink-faded-buttons-buckle",
+      "https://egl.circlly.com/auctions/ribbon-ribbon-wrapping-heart-jsk",
       "https://egl.circlly.com/auctions/ap-cotton-candy-shop-salopette-pink",
       "https://egl.circlly.com/auctions/ap-lyrical-bunny-going-out-set-with-kc-and-utk-s",
       "https://egl.circlly.com/auctions/ap-celestial-jsk-otks-set",
