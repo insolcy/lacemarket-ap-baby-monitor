@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-26T02:20:59.715Z",
+  "lastSuccessfulCheckAt": "2026-12-26T02:31:09.188Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/holy-lantern-high-waist-jsk-cb740eb1-b06f-46a9-9a93-3948ef3f5241",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-shoulder-ribbon-jsk-100-cotton-black-white-2026-ver",
       "https://egl.circlly.com/auctions/cherry-ribbon-print-jsk-58d947b5-c6ab-4d39-b532-c3bdeef85a37",
       "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf",
-      "https://egl.circlly.com/auctions/btssb-circus-tutu-jsk-4ca00895-aad8-4add-9603-d067f1bc409b",
-      "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810"
+      "https://egl.circlly.com/auctions/btssb-circus-tutu-jsk-4ca00895-aad8-4add-9603-d067f1bc409b"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/holy-lantern-high-waist-jsk-cb740eb1-b06f-46a9-9a93-3948ef3f5241",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
