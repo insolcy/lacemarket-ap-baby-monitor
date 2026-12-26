@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-26T03:00:59.513Z",
+  "lastSuccessfulCheckAt": "2026-12-26T03:10:50.188Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -915,6 +915,7 @@
       "https://egl.circlly.com/auctions/holy-lantern-high-waist-jsk-cb740eb1-b06f-46a9-9a93-3948ef3f5241",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
+      "https://egl.circlly.com/auctions/btssb-koitsukihime-stained-glass-angel-print-high-waist-op",
       "https://egl.circlly.com/auctions/fairy-tale-herbarium-pouring-an-eternity-apron-jsk",
       "https://egl.circlly.com/auctions/angelic-pretty-toy-doll-box-salopette-sax",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
@@ -929,6 +930,7 @@
       "https://egl.circlly.com/auctions/holy-lantern-high-waist-jsk-cb740eb1-b06f-46a9-9a93-3948ef3f5241",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
+      "https://egl.circlly.com/auctions/btssb-koitsukihime-stained-glass-angel-print-high-waist-op",
       "https://egl.circlly.com/auctions/fairy-tale-herbarium-pouring-an-eternity-apron-jsk",
       "https://egl.circlly.com/auctions/angelic-pretty-toy-doll-box-salopette-sax",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
@@ -1319,7 +1321,6 @@
       "https://egl.circlly.com/auctions/angelic-pretty-cherry-stamp-jsk-headbow-black",
       "https://egl.circlly.com/auctions/ap-fancy-stationery-jsk-e4ee1a35-6bb6-4f17-837e-0a9c8b04a1d2",
       "https://egl.circlly.com/auctions/angelic-pretty-cream-cookie-collection-op-2021",
-      "https://egl.circlly.com/auctions/btssb-koitsukihime-stained-glass-angel-print-high-waist-op",
       "https://egl.circlly.com/auctions/brand-new-heart-ruffle-knit-bolero-cardigan",
       "https://egl.circlly.com/auctions/angelic-pretty-halloween-happy-treat-party-cafe-skirt-spooky-cute-sweet-ap-blue-heart-apron",
       "https://egl.circlly.com/auctions/infanta-fantastic-peking-opera-jsk-7e2694e4-1820-42de-a282-a83f4b861bf9",
