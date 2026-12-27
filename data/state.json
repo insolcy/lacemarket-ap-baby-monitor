@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-27T14:42:55.425Z",
+  "lastSuccessfulCheckAt": "2026-12-27T14:51:15.916Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -922,7 +922,7 @@
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/angelic-pretty-heart-cafe-op-set-sax-op-head-bow-choker",
       "https://egl.circlly.com/auctions/cherry-ribbon-print-jsk-58d947b5-c6ab-4d39-b532-c3bdeef85a37",
-      "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf"
+      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty"
     ],
     "seen": [
       "https://egl.circlly.com/auctions/angelic-pretty-letter-doll-jsk-223063b6-14d3-4c94-9df7-f71c1ecf526d",
@@ -936,8 +936,8 @@
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/angelic-pretty-heart-cafe-op-set-sax-op-head-bow-choker",
       "https://egl.circlly.com/auctions/cherry-ribbon-print-jsk-58d947b5-c6ab-4d39-b532-c3bdeef85a37",
-      "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf",
       "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
+      "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf",
       "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790",
       "https://egl.circlly.com/auctions/angelic-pretty-symphony-heart-op-chocker-headbow",
       "https://egl.circlly.com/auctions/ap-cross-rose-op-hb-red-colorway-2009",
