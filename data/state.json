@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-27T06:01:02.304Z",
+  "lastSuccessfulCheckAt": "2026-12-27T06:10:52.554Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,7 +911,6 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
-      "https://egl.circlly.com/auctions/angelic-pretty-symphony-heart-op-chocker-headbow",
       "https://egl.circlly.com/auctions/angelic-pretty-day-dream-carnival-tiered-jsk-headbow-bonnet",
       "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
@@ -922,10 +921,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-heart-cafe-op-set-sax-op-head-bow-choker",
       "https://egl.circlly.com/auctions/cherry-ribbon-print-jsk-58d947b5-c6ab-4d39-b532-c3bdeef85a37",
       "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf",
-      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty"
+      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
+      "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790"
     ],
     "seen": [
-      "https://egl.circlly.com/auctions/angelic-pretty-symphony-heart-op-chocker-headbow",
       "https://egl.circlly.com/auctions/angelic-pretty-day-dream-carnival-tiered-jsk-headbow-bonnet",
       "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
@@ -938,6 +937,7 @@
       "https://egl.circlly.com/auctions/ap-neon-star-diner-op-in-pink-aafbb41e-0a2e-4160-8c51-11877d330ebf",
       "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
       "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790",
+      "https://egl.circlly.com/auctions/angelic-pretty-symphony-heart-op-chocker-headbow",
       "https://egl.circlly.com/auctions/ap-cross-rose-op-hb-red-colorway-2009",
       "https://egl.circlly.com/auctions/angelic-pretty-sunny-smile-laundry-op-black",
       "https://egl.circlly.com/auctions/btssb-koitsukihime-stained-glass-angel-print-high-waist-op",
