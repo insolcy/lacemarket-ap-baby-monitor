@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-28T17:21:07.589Z",
+  "lastSuccessfulCheckAt": "2026-12-28T17:31:18.028Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/angelic-pretty-lovely-toybox-jsk-1e713bee-a2a1-45b1-8d95-a61281c01d00",
       "https://egl.circlly.com/auctions/d-e4534fe8-f96a-4ff8-89cd-00bc95e04db0",
       "https://egl.circlly.com/auctions/e-3b45a37a-e5c8-45b4-81bb-20bb742e4da6",
       "https://egl.circlly.com/auctions/c-ceda09b5-a666-433f-b56a-b88ebf296119",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
       "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
-      "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
-      "https://egl.circlly.com/auctions/fairy-tale-herbarium-pouring-an-eternity-apron-jsk"
+      "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/angelic-pretty-lovely-toybox-jsk-1e713bee-a2a1-45b1-8d95-a61281c01d00",
       "https://egl.circlly.com/auctions/d-e4534fe8-f96a-4ff8-89cd-00bc95e04db0",
       "https://egl.circlly.com/auctions/e-3b45a37a-e5c8-45b4-81bb-20bb742e4da6",
       "https://egl.circlly.com/auctions/c-ceda09b5-a666-433f-b56a-b88ebf296119",
