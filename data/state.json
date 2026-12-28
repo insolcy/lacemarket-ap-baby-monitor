@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-28T10:21:06.986Z",
+  "lastSuccessfulCheckAt": "2026-12-28T10:32:29.409Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -915,7 +915,6 @@
       "https://egl.circlly.com/auctions/btssb-scallop-hem-jsk-sax",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-set",
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
-      "https://egl.circlly.com/auctions/btssb-le-ciel-etoile-night-sky-s-gift-brillante-jsk-with-kc",
       "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
@@ -930,7 +929,6 @@
       "https://egl.circlly.com/auctions/btssb-scallop-hem-jsk-sax",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-set",
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
-      "https://egl.circlly.com/auctions/btssb-le-ciel-etoile-night-sky-s-gift-brillante-jsk-with-kc",
       "https://egl.circlly.com/auctions/ap-melty-berry-princess-jsk-255f5f88-4534-49da-8a25-8af45346f4b7",
       "https://egl.circlly.com/auctions/angelic-pretty-classy-lady-op-a4e0f623-4f36-4242-a8e2-6b481219eee0",
       "https://egl.circlly.com/auctions/st-mary-holy-card-frill-jsk-baby-the-stars-shine-bright-pink",
@@ -939,6 +937,7 @@
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/angelic-pretty-heart-cafe-op-set-sax-op-head-bow-choker",
       "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
+      "https://egl.circlly.com/auctions/btssb-le-ciel-etoile-night-sky-s-gift-brillante-jsk-with-kc",
       "https://egl.circlly.com/auctions/ap-french-cafe-switching-jsk-2011-and-kc-and-otk-s-2022",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/btssb-sugar-rose-cake-op-with-belt",
