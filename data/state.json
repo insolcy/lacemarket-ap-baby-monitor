@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-28T04:31:21.653Z",
+  "lastSuccessfulCheckAt": "2026-12-28T04:41:19.260Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,6 +911,7 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/1-start-chocolate-rosette-strange-perhaps-cursed-or-hexed",
       "https://egl.circlly.com/auctions/btssb-scallop-hem-jsk-sax",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-set",
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
@@ -921,10 +922,10 @@
       "https://egl.circlly.com/auctions/angelic-pretty-toy-doll-box-salopette-sax",
       "https://egl.circlly.com/auctions/angelic-pretty-romantic-night-princess-op-8371d93b-c993-468e-98db-f0bbdafee770",
       "https://egl.circlly.com/auctions/angelic-pretty-heart-cafe-op-set-sax-op-head-bow-choker",
-      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty",
-      "https://egl.circlly.com/auctions/angelic-pretty-pure-lady-op-c02d1444-f2ad-404d-a87b-4496972fa790"
+      "https://egl.circlly.com/auctions/jewelry-aquarium-op-2019-by-angelic-pretty"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/1-start-chocolate-rosette-strange-perhaps-cursed-or-hexed",
       "https://egl.circlly.com/auctions/btssb-scallop-hem-jsk-sax",
       "https://egl.circlly.com/auctions/sugar-bouquet-op-set",
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
