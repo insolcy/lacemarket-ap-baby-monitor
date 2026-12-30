@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2026-12-30T23:10:54.031Z",
+  "lastSuccessfulCheckAt": "2026-12-30T23:31:10.522Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,9 +911,9 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/nakayoshi-bunny-jsk-bf9bbe48-29db-4fd5-8289-2d4da9d15571",
       "https://egl.circlly.com/auctions/angelic-pretty-broadcloth-gelato-jsk-lavender",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-dreamy-papillon-jsk-dress-set",
-      "https://egl.circlly.com/auctions/plus-size-friendly-btssb-shirring-princess-jsk-kc",
       "https://egl.circlly.com/auctions/2006-corduroy-shirring-ribbon-op",
       "https://egl.circlly.com/auctions/relist-bnwt-angelic-pretty-royal-crown-berry-set-navy",
       "https://egl.circlly.com/auctions/btssb-la-robe-vert-clair-op-satin-ribbon",
@@ -925,9 +925,9 @@
       "https://egl.circlly.com/auctions/1-start-chocolate-rosette-strange-perhaps-cursed-or-hexed"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/nakayoshi-bunny-jsk-bf9bbe48-29db-4fd5-8289-2d4da9d15571",
       "https://egl.circlly.com/auctions/angelic-pretty-broadcloth-gelato-jsk-lavender",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-dreamy-papillon-jsk-dress-set",
-      "https://egl.circlly.com/auctions/plus-size-friendly-btssb-shirring-princess-jsk-kc",
       "https://egl.circlly.com/auctions/2006-corduroy-shirring-ribbon-op",
       "https://egl.circlly.com/auctions/relist-bnwt-angelic-pretty-royal-crown-berry-set-navy",
       "https://egl.circlly.com/auctions/btssb-la-robe-vert-clair-op-satin-ribbon",
@@ -937,6 +937,7 @@
       "https://egl.circlly.com/auctions/e-3b45a37a-e5c8-45b4-81bb-20bb742e4da6",
       "https://egl.circlly.com/auctions/unbirthday-op-kira-imai-angelic-pretty",
       "https://egl.circlly.com/auctions/1-start-chocolate-rosette-strange-perhaps-cursed-or-hexed",
+      "https://egl.circlly.com/auctions/plus-size-friendly-btssb-shirring-princess-jsk-kc",
       "https://egl.circlly.com/auctions/angelic-pretty-wonder-party-halter-jsk-sax",
       "https://egl.circlly.com/auctions/romantic-little-garden-jsk-with-otk-s",
       "https://egl.circlly.com/auctions/full-set-baby-le-petit-chat-noir-op-le-petit-chat-blanc-set-cat-ear-headband-cat-tail",
