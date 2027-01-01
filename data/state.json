@@ -1,7 +1,7 @@
 {
   "version": 3,
   "baselineCreatedAt": "2026-08-18T16:00:23.225Z",
-  "lastSuccessfulCheckAt": "2027-01-01T23:11:12.219Z",
+  "lastSuccessfulCheckAt": "2027-01-01T23:21:13.982Z",
   "brands": {
     "ap": {
       "inventoryCountAtBaseline": 529,
@@ -911,9 +911,11 @@
   "newUnitedStatesBaselineAt": "2026-08-27T14:38:27.035Z",
   "combined": {
     "frontier": [
+      "https://egl.circlly.com/auctions/rococo-floria-jsk-65874c81-f4cc-41a6-99a4-4470a615c5d9",
       "https://egl.circlly.com/auctions/angelicpretty-day-dream-carnival-op",
       "https://egl.circlly.com/auctions/pretty-frill-jsk-plain-2022",
       "https://egl.circlly.com/auctions/nwt-btssb-little-kitten-lunaria-stripe-op",
+      "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/plus-size-altered-btssb-yellow-gingham-check-creeping-rose-doll-op-set-yellow",
       "https://egl.circlly.com/auctions/angelic-pretty-little-house-jsk-2022-2nd-release-dark-pink-handmade-matching-wrist-cuffs",
       "https://egl.circlly.com/auctions/nwt-baby-ruban-de-noel-neige-jsk-sax-2024-laforet-exclusive-read-description",
@@ -921,13 +923,14 @@
       "https://egl.circlly.com/auctions/nakayoshi-bunny-jsk-bf9bbe48-29db-4fd5-8289-2d4da9d15571",
       "https://egl.circlly.com/auctions/angelic-pretty-broadcloth-gelato-jsk-lavender",
       "https://egl.circlly.com/auctions/nwt-angelic-pretty-dreamy-papillon-jsk-dress-set",
-      "https://egl.circlly.com/auctions/relist-bnwt-angelic-pretty-royal-crown-berry-set-navy",
-      "https://egl.circlly.com/auctions/btssb-la-robe-vert-clair-op-satin-ribbon"
+      "https://egl.circlly.com/auctions/relist-bnwt-angelic-pretty-royal-crown-berry-set-navy"
     ],
     "seen": [
+      "https://egl.circlly.com/auctions/rococo-floria-jsk-65874c81-f4cc-41a6-99a4-4470a615c5d9",
       "https://egl.circlly.com/auctions/angelicpretty-day-dream-carnival-op",
       "https://egl.circlly.com/auctions/pretty-frill-jsk-plain-2022",
       "https://egl.circlly.com/auctions/nwt-btssb-little-kitten-lunaria-stripe-op",
+      "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/plus-size-altered-btssb-yellow-gingham-check-creeping-rose-doll-op-set-yellow",
       "https://egl.circlly.com/auctions/angelic-pretty-little-house-jsk-2022-2nd-release-dark-pink-handmade-matching-wrist-cuffs",
       "https://egl.circlly.com/auctions/nwt-baby-ruban-de-noel-neige-jsk-sax-2024-laforet-exclusive-read-description",
@@ -938,7 +941,6 @@
       "https://egl.circlly.com/auctions/relist-bnwt-angelic-pretty-royal-crown-berry-set-navy",
       "https://egl.circlly.com/auctions/btssb-la-robe-vert-clair-op-satin-ribbon",
       "https://egl.circlly.com/auctions/btssb-le-ciel-etoile-night-sky-s-gift-brillante-jsk-with-kc",
-      "https://egl.circlly.com/auctions/btssb-cherish-my-juicy-cherry-candy-jsk-2fcf6492-2af1-4178-bc90-a55225cca810",
       "https://egl.circlly.com/auctions/btssb-first-release-cinderella-brilliant-ball-of-magic-jsk-ii-head-bow",
       "https://egl.circlly.com/auctions/bnwt-cecia-nun-op-with-capelet-xl",
       "https://egl.circlly.com/auctions/angelic-pretty-british-bear-op-set-d8ca97f2-5f71-421b-952d-948ff0fd3f7e",
